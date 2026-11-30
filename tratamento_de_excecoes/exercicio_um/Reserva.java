@@ -14,7 +14,12 @@ public class Reserva {
 
     public Reserva() {}
 
-    public Reserva(Integer numero_do_quarto, Date dia_de_entrada, Date dia_de_saida) {
+    public Reserva(Integer numero_do_quarto, Date dia_de_entrada, Date dia_de_saida) throws Excecao_personalizada {
+
+        if (!dia_de_saida.after(dia_de_entrada)) {
+            throw new Excecao_personalizada ("A data de saída do hotel deve ser depois da data de entrada");
+        }
+
         this.numero_do_quarto = numero_do_quarto;
         this.dia_de_entrada = dia_de_entrada;
         this.dia_de_saida = dia_de_saida;
@@ -41,16 +46,16 @@ public class Reserva {
         return TimeUnit.DAYS.convert(duracao, TimeUnit.MILLISECONDS); //Transforma os MILISEGUNDOS em DIAS
     }
 
-    public void AtualizarData(Date dia_de_entrada, Date dia_de_saida) {
+    public void AtualizarData(Date dia_de_entrada, Date dia_de_saida) throws Excecao_personalizada {
 
         Date agora = new Date(); // Cria uma data com o horário de agora
 
         if (dia_de_entrada.before(agora) || dia_de_saida.before(agora)) {
-            throw new IllegalArgumentException ("As datas de reserva para atualização devem ser datas futuras");
+            throw new Excecao_personalizada ("As datas de reserva para atualização devem ser datas futuras");
         } 
         
         if (!dia_de_saida.after(dia_de_entrada)) {
-            throw new IllegalArgumentException ("A data de saída do hotel deve ser depois da data de entrada");
+            throw new Excecao_personalizada ("A data de saída do hotel deve ser depois da data de entrada");
         }
         
         this.dia_de_entrada = dia_de_entrada;

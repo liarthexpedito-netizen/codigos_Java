@@ -36,7 +36,7 @@ public class Programa {
 
         } catch (ParseException e) {
             System.out.println("Formato de dado inválido");
-        } catch (IllegalArgumentException e) {
+        } catch (Excecao_personalizada e) {
             System.out.println("Erro na reserva: " + e.getMessage());
         }
 
