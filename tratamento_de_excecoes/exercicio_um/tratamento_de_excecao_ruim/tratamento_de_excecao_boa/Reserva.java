@@ -1,4 +1,4 @@
-package tratamento_de_excecoes.exercicio_um.tratamento_de_excecao_muito_ruim;
+package tratamento_de_excecoes.exercicio_um.tratamento_de_excecao_ruim.tratamento_de_excecao_boa;
 
 import java.text.SimpleDateFormat;
 import java.util.Date;
@@ -42,6 +42,17 @@ public class Reserva {
     }
 
     public void AtualizarData(Date dia_de_entrada, Date dia_de_saida) {
+
+        Date agora = new Date(); // Cria uma data com o horário de agora
+
+        if (dia_de_entrada.before(agora) || dia_de_saida.before(agora)) {
+            throw new IllegalArgumentException ("As datas de reserva para atualização devem ser datas futuras");
+        } 
+        
+        if (!dia_de_saida.after(dia_de_entrada)) {
+            throw new IllegalArgumentException ("A data de saída do hotel deve ser depois da data de entrada");
+        }
+        
         this.dia_de_entrada = dia_de_entrada;
         this.dia_de_saida = dia_de_saida;
     }
@@ -52,7 +63,8 @@ public class Reserva {
         + numero_do_quarto 
         + ", dia de entrada no hotel: " 
         + formato.format(dia_de_entrada) 
-        + ", dia de saída do hotel: " + formato.format(dia_de_saida) 
+        + ", dia de saída do hotel: " 
+        + formato.format(dia_de_saida) 
         + ", " 
         + Duracao() 
         + " noites";
