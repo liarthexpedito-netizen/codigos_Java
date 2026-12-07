@@ -10,10 +10,10 @@ public class try_catch {
 
         /*
         try - Contém o código que representa a execução normal do trecho de código que 
-        podeacarretar em uma exceção
+        pode acarretar em uma exceção
 
         catch - Contém o código a ser executado caso uma exceção ocorra
-        Deve ser especificado o tipo da exceção a ser tratada (upcastingé permitido)
+        Deve ser especificado o tipo da exceção a ser tratada.
         */
 
         try {
