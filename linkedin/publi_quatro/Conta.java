@@ -77,7 +77,6 @@ public class Conta {
 
     @Override 
     public String toString() {
-        return "Nova saldo: R$" + String.format("%.2f", getSaldo());
+        return "Novo saldo: R$" + String.format("%.2f", getSaldo());
     }
-
 }

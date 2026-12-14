@@ -38,5 +38,4 @@ public class Caixa_eletronico {
 
         sc.close();
     }
-    
 }
