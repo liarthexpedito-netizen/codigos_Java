@@ -12,6 +12,4 @@ public class Servico_de_contrato {
 
         
     }
-    
-
 }
