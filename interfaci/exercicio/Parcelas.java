@@ -1,24 +1,24 @@
 package interfaci.exercicio;
 
-import java.util.Date;
+import java.time.LocalDate;
 
 public class Parcelas {
 
-    public Date data_de_vencimento;
+    public LocalDate data_de_vencimento;
     public Double quantia;
 
     public Parcelas() {}
 
-    public Parcelas(Date data_de_vencimento, Double quantia) {
+    public Parcelas(LocalDate data_de_vencimento, Double quantia) {
         this.data_de_vencimento = data_de_vencimento;
         this.quantia = quantia;
     }
 
-    public Date getData_de_vencimento() {
+    public LocalDate getData_de_vencimento() {
         return data_de_vencimento;
     }
 
-    public void setData_de_vencimento(Date data_de_vencimento) {
+    public void setData_de_vencimento(LocalDate data_de_vencimento) {
         this.data_de_vencimento = data_de_vencimento;
     }
 
