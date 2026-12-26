@@ -6,7 +6,7 @@ public class Funcionario_terceirizado extends Funcionarios {
     
     private Double valor_adicional;
 
-    public  Funcionario_terceirizado() {super();}
+    public Funcionario_terceirizado() {super();}
 
     public Funcionario_terceirizado(String nome, Integer horas_trabalhadas, Double valor_por_hora, Double valor_adicional) {
         super(nome, horas_trabalhadas, valor_por_hora);
