@@ -26,9 +26,14 @@ public class Programa {
         System.out.print("Entre com o número de parcelas: ");
         int numero_de_parcelas = sc.nextInt();
 
+        Servico_de_contrato servico_de_contrato = new Servico_de_contrato(new Paypal_servico());
 
+        servico_de_contrato.Processamento_de_Contrato(contrato, numero_de_parcelas);
 
-
+        System.out.println("PARCELAS: ");
+        for (Parcelas parcelas : contrato.getLista_de_parcelas()) {
+            System.out.println(parcelas);
+        }
 
         sc.close();
     }

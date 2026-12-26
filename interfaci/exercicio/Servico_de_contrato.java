@@ -23,7 +23,6 @@ public class Servico_de_contrato {
             contrato.getLista_de_parcelas().add(new Parcelas(soma_de_meses, cota));
 
         }
-        
     }
 }
 

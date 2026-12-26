@@ -1,8 +1,11 @@
 package interfaci.exercicio;
 
 import java.time.LocalDate;
+import java.time.format.DateTimeFormatter;
 
 public class Parcelas {
+
+    private static DateTimeFormatter formato = DateTimeFormatter.ofPattern("dd/MM/yyyy");
 
     public LocalDate data_de_vencimento;
     public Double quantia;
@@ -29,4 +32,9 @@ public class Parcelas {
     public void setQuantia(Double quantia) {
         this.quantia = quantia;
     }
+
+    @Override
+	public String toString() {
+		return data_de_vencimento.format(formato) + " - " + String.format("%.2f", quantia);
+ 	}
 }
