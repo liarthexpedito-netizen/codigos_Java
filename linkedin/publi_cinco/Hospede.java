@@ -2,21 +2,17 @@ package linkedin.publi_cinco;
 
 public class Hospede {
 
-    //Atributos
     private String nome;
     private String telefone;
     private Hotel hotel;
 
-    //Construtor padrão
     public Hospede() {}
 
-    //Contrutor com argumentos
     public Hospede(String nome, String telefone) {
         this.nome = nome;
         this.telefone = telefone;
     }
 
-    //Métodos get e set
     public String getNome() {
         return nome;
     }

@@ -7,19 +7,15 @@ import java.time.LocalDateTime;
 
 public class Hotel implements Calculo_de_hospedagem {
 
-    //Atributos
     private LocalDateTime data_e_hora_de_chegada;
     private LocalDateTime data_e_hora_de_saida;
     private int numero_do_quarto;
 
-    //COMPOSIÇÃO
     //Um hotel pode ter vários hospedes, então serão armazenados em lista
     private List <Hospede> lista = new ArrayList<>();
 
-    //Construtor padrão
     public Hotel() {}
 
-    //Construtor com argumentos
     public Hotel(LocalDateTime data_e_hora_de_chegada, LocalDateTime data_e_hora_de_saida, int numero_do_quarto) {
         this.data_e_hora_de_chegada = data_e_hora_de_chegada;
         this.data_e_hora_de_saida = data_e_hora_de_saida;
