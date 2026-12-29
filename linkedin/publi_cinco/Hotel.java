@@ -73,5 +73,4 @@ public class Hotel implements Calculo_de_hospedagem {
     public Double CalcularValorHospedagem() {
         return CalcularTotalDias() * 120.00;
     }
-
 }

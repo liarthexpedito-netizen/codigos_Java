@@ -43,6 +43,5 @@ public class Hospede {
            "\nTelefone: " + getTelefone() +
            "\nNúmero do quarto: " + hotel.getNumero_do_quarto() +
            "\nTotal de dias: " + String.format("%.0f", hotel.CalcularTotalDias());
-}
-
+    }
 }
